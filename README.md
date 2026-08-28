@@ -6,7 +6,7 @@ A modern, production-ready **EcoLeaf Website** built with a decoupled architectu
 
 ---
 
-## 🚀 Architecture Overview
+## 🚀 Architecture Overview 
 
 This project is fully decoupled and split into three core layers:
 1. **Frontend:** Single Page Application (SPA) focusing on an interactive, state-driven user experience.
